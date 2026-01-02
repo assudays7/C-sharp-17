@@ -1,0 +1,14 @@
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 4\day5\hometask3\bin\Debug\net9.0\hometask3.exe
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 4\day5\hometask3\bin\Debug\net9.0\hometask3.deps.json
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 4\day5\hometask3\bin\Debug\net9.0\hometask3.runtimeconfig.json
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 4\day5\hometask3\bin\Debug\net9.0\hometask3.dll
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 4\day5\hometask3\bin\Debug\net9.0\hometask3.pdb
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 4\day5\hometask3\obj\Debug\net9.0\hometask3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 4\day5\hometask3\obj\Debug\net9.0\hometask3.AssemblyInfoInputs.cache
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 4\day5\hometask3\obj\Debug\net9.0\hometask3.AssemblyInfo.cs
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 4\day5\hometask3\obj\Debug\net9.0\hometask3.csproj.CoreCompileInputs.cache
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 4\day5\hometask3\obj\Debug\net9.0\hometask3.dll
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 4\day5\hometask3\obj\Debug\net9.0\refint\hometask3.dll
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 4\day5\hometask3\obj\Debug\net9.0\hometask3.pdb
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 4\day5\hometask3\obj\Debug\net9.0\hometask3.genruntimeconfig.cache
+C:\Users\THUNDEROBOT\Desktop\C#\C# week 4\day5\hometask3\obj\Debug\net9.0\ref\hometask3.dll
